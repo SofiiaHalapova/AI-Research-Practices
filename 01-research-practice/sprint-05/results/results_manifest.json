@@ -1,0 +1,26 @@
+{
+  "sprint": 5,
+  "python_version": "3.14.3",
+  "torch_version": "2.14.1+cu130",
+  "measurement_rows": 9,
+  "pilot_reused_once": true,
+  "checkpoint_sha256": {
+    "cqt_lcnn_seed42.pt": "3baba464aee1480915a8f079f6ebe0ba5df27d9e1ab5cfdfd2cfbe3142d3fcd9",
+    "cqt_lcnn_seed123.pt": "02a812154d4556ac9cb5537ecf8395ba992a64cb876a9e5cfb7c51543cd65366",
+    "cqt_lcnn_seed2026.pt": "5da8754688eae7aa3b1ea4f61928a39c9a9df32620c0e30f6c60c10ddddb3e09",
+    "aasist_l_seed42.pt": "b7a1953885ac29deffa32fa45a29d3273585d00c49bff4ebe1436bf2d931a9d3",
+    "aasist_l_seed123.pt": "882c9d8b30b0da70b03ad6319608c378a69ffbf0944ad250e52439a926ff25cb",
+    "aasist_l_seed2026.pt": "e44906185a3582172335246d6af86262107f514c2a55aba61093481243702e6c",
+    "wav2vec2_linear_seed42.pt": "69fc7601db002d671c5eb7ff8817fddeb26f20af81bd3519336f70c949e47d7a",
+    "wav2vec2_linear_seed123.pt": "3105c414b5fdd7061caea148c4f65a4a318b20f8b3898f98ac9a2fd7bd0c8bfc",
+    "wav2vec2_linear_seed2026.pt": "d716c2faab732ae989af6351bc0775eae45d51bb3f33193f6e57f7a041917b6f"
+  },
+  "files": [
+    "measurements.csv",
+    "summary.csv",
+    "per_attack_eer.csv",
+    "rq1_quality.png",
+    "rq2_degradation.png",
+    "rq3_variability.png"
+  ]
+}
