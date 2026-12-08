@@ -10,6 +10,9 @@ __pycache__/
 .venv/
 venv/
 env/
+data/
+*.pt
+*.pth
 .env
 .env.*
 !.env.example

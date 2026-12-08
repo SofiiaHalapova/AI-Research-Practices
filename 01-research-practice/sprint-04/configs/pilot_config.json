@@ -1,0 +1,23 @@
+{
+  "dataset": "ASVspoof2019_LA",
+  "dataset_doi": "10.7488/ds/2555",
+  "data_root": "data/LA",
+  "sample_rate": 16000,
+  "target_samples": 64600,
+  "models": [
+    "cqt_lcnn",
+    "aasist_l",
+    "wav2vec2_linear"
+  ],
+  "wav2vec2_pretrained": "facebook/wav2vec2-base",
+  "freeze_wav2vec2_feature_extractor": true,
+  "seeds": [42, 123, 2026],
+  "pilot_seed": 42,
+  "batch_size": 16,
+  "epochs": 10,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "early_stopping_patience": 3,
+  "use_augmentation": false,
+  "output_dir": "results"
+}
